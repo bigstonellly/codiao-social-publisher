@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CODIAO Social Publisher</title>
+  <meta name="description" content="Privacy Policy for CODIAO Social Publisher describing actual data flows, OAuth permissions, third-party services, retention, and user rights." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#0F172A"/>
+          <path d="M23.5 13.2C22.2 11.7 20.3 10.8 18.1 10.8C13.9 10.8 10.6 14 10.6 18C10.6 22 13.9 25.2 18.1 25.2C20.3 25.2 22.2 24.3 23.5 22.8" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+          <circle cx="24.2" cy="18" r="2.2" fill="#38BDF8"/>
+        </svg>
+        <span>CODIAO Social Publisher</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="doc-card">
+      <span class="pill pill-ok">Effective December 8, 2026</span>
+      <h1>Privacy Policy</h1>
+      <div class="meta-bar">
+        <span><strong>Application:</strong> CODIAO Social Publisher</span>
+        <span><strong>Operator:</strong> CODIAO Brand Operations</span>
+        <span><strong>Last Updated:</strong> December 8, 2026</span>
+      </div>
+
+      <p>
+        This Privacy Policy explains how <strong>CODIAO Social Publisher</strong> ("the Application"), operated by
+        <strong>CODIAO Brand Operations</strong> ("we", "us", or "CODIAO"), accesses, processes, stores, and deletes
+        data when connecting to social media platform APIs, including the Pinterest API, Google/YouTube APIs, and
+        Meta platforms.
+      </p>
+
+      <h2>1. Nature of the Application</h2>
+      <p>
+        CODIAO Social Publisher is an <strong>internal, first-party brand management tool</strong> operated strictly
+        on operator-controlled local workstations to manage CODIAO's own official social media channels. The
+        Application is not offered to the general public, does not support public user accounts, and does not process
+        online purchases or financial transactions.
+      </p>
+      <p>
+        This static informational website itself does not use tracking cookies, advertising pixels, third-party
+        analytics scripts, or user login forms.
+      </p>
+
+      <h2>2. Information Accessed and Processed</h2>
+      <p>
+        When the authorized CODIAO account owner connects a CODIAO-owned social media account via OAuth 2.0 or an
+        authorized API key, the Application accesses only the minimum data necessary for internal publishing and
+        own-account performance analysis:
+      </p>
+      <ul>
+        <li><strong>Account &amp; Authorization Data:</strong> Platform account/channel identifiers (such as Pinterest account/board IDs, YouTube channel ID, and connected channel handles) and OAuth 2.0 access/refresh tokens granted by the CODIAO account owner.</li>
+        <li><strong>Brand Content &amp; Publishing Metadata:</strong> CODIAO-owned video files, titles, descriptions, captions, hashtags, destination product URLs, scheduled publish timestamps, and platform-assigned post/Pin IDs and URLs.</li>
+        <li><strong>Aggregated Own-Account Analytics:</strong> Post-level and channel-level metrics for CODIAO's own published content (such as views, impressions, reach, likes, comments, shares, saves, average watch time, audience country distribution, and traffic sources), plus optional manual summaries recorded by the CODIAO operator.</li>
+      </ul>
+      <p>
+        <strong>What We Do Not Collect:</strong> We do not collect sensitive personal data (such as government IDs,
+        payment card data, health data, or precise geolocation) and we do not harvest personal profiles of end
+        consumers or unauthorized third-party users.
+      </p>
+
+      <h2>3. How We Use Information (Including AI-Assisted Workflows)</h2>
+      <ul>
+        <li><strong>Human-Approved Publishing:</strong> To stage, schedule, publish, and verify CODIAO's own video content and Pins on authorized CODIAO channels after explicit human operator review and approval.</li>
+        <li><strong>Internal Performance Measurement:</strong> To monitor 24-hour, 72-hour, 7-day, and 30-day performance trends for CODIAO's own videos and improve future brand creative quality.</li>
+        <li><strong>AI-Assisted Internal Operations:</strong> We may use AI tools internally to help draft brand copy, validate media specifications, and summarize aggregated performance metrics of CODIAO's own content. All publishing decisions remain human-approved.</li>
+        <li><strong>No Sale &amp; No External AI Training:</strong> We never sell, rent, or trade platform API data to third parties or data brokers. We do not use data retrieved from Pinterest, Meta, or Google/YouTube APIs to train external or public machine learning or generative AI models.</li>
+      </ul>
+
+      <h2>4. Third-Party Services &amp; API Integrations</h2>
+      <p>
+        To perform the functions above for CODIAO's own accounts, the Application interacts with the following
+        third-party services strictly within their official terms:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Service / API</th>
+            <th>Actual Role in System</th>
+            <th>Data Shared / Retrieved</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Pinterest API (v5)</strong></td>
+            <td>Trial/sandbox testing and, when approved for Standard Access, publishing CODIAO Pins to authorized boards and retrieving own-account Pin/board metadata and analytics.</td>
+            <td>OAuth tokens, CODIAO-owned Pin media/metadata, board/Pin IDs, and aggregated own-account metrics.</td>
+          </tr>
+          <tr>
+            <td><strong>Google / YouTube Data API v3 &amp; YouTube Analytics API</strong></td>
+            <td>Read-only retrieval of CODIAO's own YouTube channel and video analytics (<code>youtube.readonly</code>, <code>yt-analytics.readonly</code>).</td>
+            <td>Read-only OAuth tokens and aggregated own-channel/video statistics, traffic sources, country totals, and retention curves.</td>
+          </tr>
+          <tr>
+            <td><strong>Buffer GraphQL API</strong></td>
+            <td>Scheduling and publishing CODIAO's own posts to connected channels and reading post-level performance metrics.</td>
+            <td>Post captions, scheduled times, temporary staged media URLs, post IDs, and aggregated post metrics.</td>
+          </tr>
+          <tr>
+            <td><strong>Cloudinary</strong></td>
+            <td>Temporary cloud media hosting for CODIAO-owned video files solely so scheduling APIs can fetch media over HTTPS.</td>
+            <td>CODIAO-owned video files during active publishing and retry windows.</td>
+          </tr>
+          <tr>
+            <td><strong>Virlo API</strong></td>
+            <td>Scheduled read-only retrieval of publicly visible engagement counts strictly for CODIAO's own social media handles.</td>
+            <td>Public CODIAO handle names and publicly visible post URLs/engagement counts.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Use of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements. Use of Pinterest APIs adheres to the
+        <a href="https://policy.pinterest.com/en/developer-guidelines" target="_blank" rel="noopener noreferrer">Pinterest Developer Guidelines</a>.
+      </p>
+
+      <h2>5. Data Storage, Security &amp; Retention</h2>
+      <ul>
+        <li><strong>Local Storage Architecture:</strong> Operational metadata, publishing logs, and aggregated own-account analytics snapshots are stored locally in an operator-managed SQLite database and local report files on the CODIAO operator's workstation, rather than on a public multi-tenant cloud database.</li>
+        <li><strong>Credential Handling:</strong> API keys, OAuth client secrets, and access/refresh tokens are stored in local configuration files excluded from source-control repositories (<code>.gitignore</code>) and masked in application logs.</li>
+        <li><strong>Media Staging Cleanup:</strong> Video files temporarily hosted on Cloudinary are staged only for publishing delivery and are evaluated for deletion after publishing verification and retry protection windows complete.</li>
+        <li><strong>Platform-Specific Caching &amp; Retention:</strong> We do not permanently cache restricted Pinterest user data beyond immediate operational needs required to manage CODIAO's own publishing workflow. Local publishing logs and aggregated own-account analytics snapshots are retained until manually deleted by the operator, or deleted promptly upon OAuth revocation or a verified deletion request.</li>
+        <li><strong>Honest Security Scope:</strong> While we enforce local access controls, credential isolation, and read-only scopes where possible, no electronic storage or transmission method is guaranteed 100% impenetrable.</li>
+      </ul>
+
+      <h2>6. User Control, Access Revocation &amp; Data Deletion</h2>
+      <p>
+        Because the Application serves only authorized CODIAO brand accounts, the account owner may revoke API access
+        at any time directly in the respective platform's security settings (Pinterest, Meta/Instagram/Facebook, or
+        Google/YouTube) and request immediate deletion of any locally stored tokens or associated records.
+      </p>
+      <p>
+        Complete step-by-step revocation and deletion instructions are available on our
+        <a href="data-deletion.html">Data Deletion &amp; Access Revocation</a> page.
+      </p>
+
+      <h2>7. Changes to This Policy &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy whenever our API integrations or compliance obligations change; the
+        "Last Updated" date at the top reflects the latest revision.
+      </p>
+      <p>
+        For privacy inquiries, compliance verification, or data deletion requests regarding CODIAO Social Publisher,
+        please contact the CODIAO brand operator through the channels listed on our
+        <a href="data-deletion.html#contact">Data Deletion &amp; Contact</a> page or via CODIAO's official Amazon US
+        brand listing (<a href="https://www.amazon.com/dp/B0GY11YXL3" target="_blank" rel="noopener noreferrer">Sold by CODIAO on Amazon.com</a>).
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 CODIAO Brand Operations &middot; CODIAO Social Publisher</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

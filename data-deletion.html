@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Deletion &amp; Access Revocation — CODIAO Social Publisher</title>
+  <meta name="description" content="How to revoke platform OAuth access and request deletion of locally stored data from CODIAO Social Publisher." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#0F172A"/>
+          <path d="M23.5 13.2C22.2 11.7 20.3 10.8 18.1 10.8C13.9 10.8 10.6 14 10.6 18C10.6 22 13.9 25.2 18.1 25.2C20.3 25.2 22.2 24.3 23.5 22.8" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+          <circle cx="24.2" cy="18" r="2.2" fill="#38BDF8"/>
+        </svg>
+        <span>CODIAO Social Publisher</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="data-deletion.html" class="active">Data Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="doc-card">
+      <span class="pill">Platform Compliance &amp; User Control</span>
+      <h1>Data Deletion &amp; Access Revocation Instructions</h1>
+      <div class="meta-bar">
+        <span><strong>Application:</strong> CODIAO Social Publisher</span>
+        <span><strong>Scope:</strong> Pinterest, Meta (Instagram / Facebook), Google / YouTube</span>
+        <span><strong>Last Updated:</strong> December 8, 2026</span>
+      </div>
+
+      <p>
+        <strong>CODIAO Social Publisher</strong> is an internal first-party application used solely by CODIAO Brand
+        Operations for its own authorized social media accounts. If you are an authorized account holder or platform
+        reviewer seeking to revoke API permissions or delete locally stored data associated with a connected platform
+        account, please follow the steps below.
+      </p>
+
+      <h2>Step 1: Revoke OAuth Access on Your Platform Account</h2>
+      <p>You can immediately terminate API access directly from the connected platform at any time:</p>
+      <ul>
+        <li>
+          <strong>Pinterest:</strong> Sign in to Pinterest &rarr; go to <em>Settings</em> &rarr;
+          <em>Security &amp; logins</em> (or <em>Apps</em>) &rarr; locate <strong>CODIAO Social Publisher</strong> &rarr;
+          select <strong>Revoke access</strong>.
+        </li>
+        <li>
+          <strong>Meta (Instagram / Facebook):</strong> Sign in to Facebook or Instagram &rarr; open
+          <em>Settings &amp; Privacy</em> &rarr; <em>Apps and Websites</em> / <em>Business Integrations</em> &rarr;
+          select <strong>CODIAO Social Publisher</strong> &rarr; click <strong>Remove</strong>.
+        </li>
+        <li>
+          <strong>Google / YouTube:</strong> Visit
+          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Third-Party Access</a>
+          &rarr; select the CODIAO YouTube Analytics read-only client &rarr; click <strong>Remove Access</strong>.
+        </li>
+      </ul>
+
+      <h2>Step 2: Request Local Data Deletion</h2>
+      <p>
+        Once platform access is revoked, or if you wish to have locally stored operational data purged immediately,
+        submit a deletion request identifying:
+      </p>
+      <ol>
+        <li>The platform name (e.g., Pinterest, Instagram, Facebook, or YouTube);</li>
+        <li>The connected account handle or channel/account ID;</li>
+        <li>The specific scope of deletion requested (OAuth tokens only, or all associated local publishing logs and analytics snapshots).</li>
+      </ol>
+
+      <h2>What Data Is Deleted</h2>
+      <p>Upon verification of a deletion request, the CODIAO brand operator permanently deletes:</p>
+      <ul>
+        <li>All locally stored OAuth 2.0 access tokens, refresh tokens, and client authorization state for the specified platform;</li>
+        <li>Any locally cached platform metadata, post/Pin IDs, and aggregated analytics snapshots for the specified platform account in our local SQLite database and exported report files;</li>
+        <li>Any remaining temporarily staged video assets on Cloudinary associated with unpublished jobs for that account.</li>
+      </ul>
+      <p>
+        <em>Note:</em> Deleting local records in CODIAO Social Publisher does not automatically delete content that was
+        already publicly published on Pinterest, YouTube, Instagram, or TikTok. Published posts or Pins can be deleted
+        directly inside each platform's native interface.
+      </p>
+
+      <h2>Processing Timeframe</h2>
+      <p>
+        Because CODIAO Social Publisher is a single-brand internal tool with direct local database administration,
+        verified deletion requests are processed promptly and completed within <strong>7 business days</strong>.
+      </p>
+
+      <h2 id="contact">Operator Contact Channels</h2>
+      <div class="callout">
+        <p style="margin:0 0 8px;"><strong>Primary Brand Contact (CODIAO Brand Operations):</strong></p>
+        <ul style="margin:0;">
+          <li><strong>GitHub Compliance Repository:</strong> Open a data deletion or privacy request issue via the public repository hosting this documentation site (linked in the site deployment).</li>
+          <li><strong>Amazon Brand Seller Messaging:</strong> Contact <strong>CODIAO</strong> directly via our official Amazon US product page (<a href="https://www.amazon.com/dp/B0GY11YXL3" target="_blank" rel="noopener noreferrer">Sold by CODIAO on Amazon.com</a> &rarr; Seller Profile &rarr; <em>Ask a question</em>).</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 CODIAO Brand Operations &middot; CODIAO Social Publisher</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
